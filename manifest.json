@@ -1,0 +1,9 @@
+{
+  "name": "Detallamor by Lay",
+  "short_name": "Detallamor",
+  "description": "Panel de marketing de Detallamor by Lay",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff4f0",
+  "theme_color": "#f36d59"
+}
